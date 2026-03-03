@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+}
+.header {
+  background-color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav {
+  display: flex;
+  gap: 20px;
+}
+.logo {
+  display: flex;
+  gap: 10px;
+  font-weight: bold;
+  align-items: center; 
+}
+.nav a {
+  color: pink;
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+.nav a:hover {
+  background-color: rgb(255, 172, 186);
+  color: white;
+}
+.glav {
+  background-color: pink;
+  position: relative;
+  text-decoration: none;
+  padding: 300px 20px;
+  color: white;
+  text-align: center;
+  overflow: hidden;
+}
+
+.glav h1 {
+  font-size: 34px;
+  margin-bottom: 25px;
+}
+.glav p {
+  margin-bottom: 40px;
+  font-size: 18px;
+}
+.button {
+  color: pink;
+  text-decoration: none;
+  padding: 14px;
+  background-color: white;
+  border-radius: 20px;
+}
+.button:hover{
+  background-color: rgb(255, 172, 186);
+  color: white;
+}
+.logo_f{
+  width: 50px;
+  height: 50px;
+}
+.logo_t{
+  font-size: 22px;
+  color: pink;
+  font-weight: bold;
+}
+.catalog{
+  padding: 80px 0;
+} 
+.filter{
+  width: 250px;
+  height: 600px;
+  border: 2px solid pink;
+  border-radius: 20px;
+  padding: 20px;
+}
+.cards{
+  max-width: 1200px;
+  margin: 0 auto; 
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card{
+  background-color: pink;
+  color: white;
+  padding: 20px;
+  border-radius: 20px;
+}
+.product{
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+.icon_p{
+  width: 20px;
+  background-position:right;
+}
+.about {
+  background-color: white;
+  color: rgb(190, 126, 137);
+  border-radius: 15px;
+}
+.about h1 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+footer {
+background-color: pink;
+color: white;
+padding: 40px 0;
+margin-top: 80px;
+}
+footer h5 {
+color: #ffffff;
+margin-bottom: 20px;
+}
+footer a {
+color: rgba(255, 255, 255, 0.7);
+text-decoration: none;
+transition: color 0.3s ease;
+}
+footer a:hover {
+color: #ffffff;
+}
+#carouselExampleCaptions {
+  max-width: 900px;
+  margin: 60px auto;
+}
+
+.carousel-inner img {
+  height: 400px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+@media (max-width: 575px) {
+  .header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .nav {
+    flex-direction: column;
+    align-items: center;
+  }
+  .glav {
+    padding: 80px 20px;
+  }
+  .glav h1 {
+    font-size: 26px;
+  }
+  .glav p {
+    font-size: 16px;
+  }
+  .cards {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 0 20px;
+  }
+  .catalog {
+    padding: 50px 0;
+  }
+  #carouselExampleCaptions {
+    max-width: 100%;
+    margin: 40px 15px;
+  }
+  .carousel-inner img {
+    height: 250px;
+  }
+  footer .row {
+    text-align: center;
+  }
+  footer .col-md-4 {
+    margin-bottom: 25px;
+  }
+
+}
